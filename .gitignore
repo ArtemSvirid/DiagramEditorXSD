@@ -1,0 +1,21 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+*.useroscache
+*.sln.docstates
+
+## Visual studio
+.vs/
+.vscode/
+*.swp
+*.*~
+project.lock.json
+
+## Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+[Bb}in/
+[Oo]bj/

@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/DiagramEditorXSD.Core/DiagramEditorXSD.Core.csproj" />
+    <Project Path="src/DiagramEditorXSD.Domain/DiagramEditorXSD.Domain.csproj" />
+    <Project Path="src/DiagramEditorXSD/DiagramEditorXSD.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/DiagramEditorXSD.Tests/DiagramEditorXSD.Tests.csproj" />
+  </Folder>
+</Solution>
